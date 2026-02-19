@@ -7,42 +7,159 @@
     <style>
         body {
             font-family: 'Segoe UI', Arial, sans-serif;
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #e6f3ff;
+            background: linear-gradient(135deg, #0a2f44 0%, #1b5e7a 100%);
             color: #003366;
         }
+        
+        .container {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+        
         h1 {
             color: #0066cc;
-            border-bottom: 3px solid #0099ff;
-            padding-bottom: 10px;
+            border-bottom: 4px solid #0099ff;
+            padding-bottom: 15px;
             text-align: center;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-top: 0;
         }
+        
+        /* Главное изображение кита */
+        .hero-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 20px 0;
+            box-shadow: 0 15px 40px rgba(0,102,204,0.4);
+            border: 5px solid white;
+            transition: transform 0.3s ease;
+        }
+        
+        .hero-image:hover {
+            transform: scale(1.02);
+        }
+        
+        .image-caption {
+            text-align: center;
+            color: #0066cc;
+            font-style: italic;
+            margin-top: -10px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        
         h2 {
             color: #004080;
-            background-color: #cce6ff;
-            padding: 8px;
-            border-radius: 5px;
+            background: linear-gradient(90deg, #cce6ff, transparent);
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 8px solid #0099ff;
         }
+        
         p {
             line-height: 1.6;
             background-color: white;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            font-size: 1.1em;
+            border: 1px solid #cce6ff;
         }
+        
+        .fact-box {
+            background-color: #e6f3ff;
+            border-radius: 15px;
+            padding: 5px 20px;
+            margin: 20px 0;
+            border-left: 8px solid #0099ff;
+        }
+        
+        .fact-box p {
+            background: transparent;
+            box-shadow: none;
+            padding: 10px 0;
+        }
+        
         .footer {
-            margin-top: 30px;
+            margin-top: 40px;
             text-align: center;
+            padding-top: 20px;
+            border-top: 3px solid #0099ff;
             font-style: italic;
             color: #666;
+        }
+        
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+            justify-content: center;
+        }
+        
+        .stat-item {
+            background: linear-gradient(135deg, #0066cc, #0099ff);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,102,204,0.3);
         }
     </style>
 </head>
 <body>
+    <div class="container">
+        <h1>🌊 Загадки океана</h1>
+        
+        <!-- ГЛАВНОЕ ИЗОБРАЖЕНИЕ КИТА -->
+        <img src="images/kit.jpeg" alt="Синий кит в океане" class="hero-image" onerror="this.style.display='none'; document.querySelector('.image-caption').style.display='none';">
+        <div class="image-caption">Синий кит — величайшее животное планеты</div>
+        
+        <div class="stats">
+            <span class="stat-item">🐋 200 тонн веса</span>
+            <span class="stat-item">📏 33 метра длина</span>
+            <span class="stat-item">❤️ Сердце с автомобиль</span>
+            <span class="stat-item">🍤 4 тонны криля/день</span>
+        </div>
+        
+        <h2>🐋 Синий кит</h2>
+        <p>Синий кит — самое большое животное на планете. Его вес может достигать 200 тонн (как 40 слонов!), а длина — 33 метра. Сердце синего кита размером с автомобиль, а по его сосудам может проплыть человек. Интересно, что эти гиганты питаются крилем — мельчайшими рачками, съедая до 4 тонн в день!</p>
+        
+        <div class="fact-box">
+            <p>💙 <strong>Интересный факт:</strong> Песни синих китов — самые громкие звуки в животном мире. Они слышны на расстоянии до 1600 км!</p>
+        </div>
+        
+        <h2>🐙 Осьминог</h2>
+        <p>Осьминоги — настоящие интеллектуалы моря. У них три сердца, голубая кровь (из-за содержания меди вместо железа) и девять мозгов! Один главный мозг и по одному в каждом щупальце. Они умеют менять цвет, форму и текстуру кожи за доли секунды, маскируясь под окружающую среду. Осьминоги открывают банки, решают головоломки и узнают людей в лицо.</p>
+        
+        <h2>🐠 Рыба-клоун</h2>
+        <p>Рыбы-клоуны стали знамениты благодаря мультфильму "В поисках Немо". Они живут в симбиозе с ядовитыми актиниями: рыба покрыта специальной слизью, защищающей от яда, и привлекает других рыб, которых актиния парализует и съедает, а "клоун" получает остатки трапезы. Все рыбы-клоуны рождаются самцами и могут менять пол в течение жизни!</p>
+        
+        <h2>🦑 Кальмар-вампир</h2>
+        <p>Несмотря на название, кальмар-вампир не пьет кровь. Он обитает на глубине 600-900 метров, где почти нет кислорода. У него самые большие глаза относительно размера тела в животном мире. При опасности он выворачивает себя наизнанку, покрываясь шипами, и светится в темноте синими огоньками, создавая завораживающее зрелище.</p>
+        
+        <h2>🐬 Дельфины</h2>
+        <p>Дельфины — одни из самых умных животных. У них сложный язык из свистов и щелчков, они узнают себя в зеркале и дают друг другу имена! Дельфины спят с одним открытым глазом, потому что половина их мозга всегда бодрствует, чтобы контролировать дыхание и следить за хищниками. Они спасают тонущих людей и даже помогают рыбакам загонять рыбу в сети.</p>
+        
         <h2>🐢 Морская черепаха</h2>
-    <p>Морские черепахи совершают невероятные миграции — проплывают тысячи километров, чтобы вернуться на тот же пляж, где родились. Они ориентируются по магнитному полю Земли. Температура песка определяет пол черепашки: если песок теплее — родятся самки, холоднее — самцы. Из-за глобального потепления сейчас рождается больше самок, что угрожает популяции.</p>
-    <h2>🎐 Медуза</h2>
-    <p>Медузы существуют на Земле более 500 миллионов лет. У них нет мозга, сердца и костей, но они умеют светиться в темноте. Одна из видов медуз (Turritopsis dohrnii) теоретически бессмертна — она может возвращаться к молодой стадии.</p>
+        <p>Морские черепахи совершают невероятные миграции — проплывают тысячи километров, чтобы вернуться на тот же пляж, где родились. Они ориентируются по магнитному полю Земли. Температура песка определяет пол черепашки: если песок теплее — родятся самки, холоднее — самцы. Из-за глобального потепления сейчас рождается больше самок, что угрожает популяции.</p>
+        
+        <h2>🎐 Медуза</h2>
+        <p>Медузы существуют на Земле более 500 миллионов лет. У них нет мозга, сердца и костей, но они умеют светиться в темноте. Одна из видов медуз (Turritopsis dohrnii) теоретически бессмертна — она может возвращаться к молодой стадии.</p>
+        
+        <div class="footer">
+            <p>© Морской блог | Интересные факты об океане</p>
+        </div>
+    </div>
+</body>
 </html>
